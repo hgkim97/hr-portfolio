@@ -5,6 +5,7 @@ const navItems = [
   { label: '소개', href: '#about' },
   { label: '전문 영역', href: '#expertise' },
   { label: '경력', href: '#experience' },
+  { label: '프로젝트', href: '#projects' },
   { label: '주요 성과', href: '#achievements' },
   { label: '자격증', href: '#certifications' },
   { label: '연락처', href: '#contact' },
