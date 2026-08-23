@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
-import { IBM_Plex_Sans_KR } from 'next/font/google'
+import localFont from 'next/font/local'
 import './globals.css'
 
-const ibmPlexSansKR = IBM_Plex_Sans_KR({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '700'],
+const pretendard = localFont({
+  src: './fonts/PretendardVariable.woff2',
   display: 'swap',
+  weight: '45 930',
 })
 
 export const metadata: Metadata = {
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ko">
-      <body className={ibmPlexSansKR.className}>{children}</body>
+      <body className={pretendard.className}>{children}</body>
     </html>
   )
 }
