@@ -24,22 +24,18 @@ export default function Navigation() {
   return (
     <nav
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-        scrolled ? 'bg-white/95 backdrop-blur-sm shadow-sm' : 'bg-transparent'
+        scrolled ? 'bg-white/95 backdrop-blur-sm shadow-sm' : 'bg-white/80 backdrop-blur-sm'
       }`}
     >
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-        <span className={`font-bold text-lg transition-colors ${scrolled ? 'text-slate-900' : 'text-white'}`}>
-          김현경
-        </span>
+        <span className="font-bold text-lg text-slate-900">김현경의 포트폴리오</span>
 
         <ul className="hidden md:flex gap-8">
           {navItems.map((item) => (
             <li key={item.href}>
               <a
                 href={item.href}
-                className={`text-sm transition-colors hover:text-indigo-500 ${
-                  scrolled ? 'text-slate-600' : 'text-slate-300'
-                }`}
+                className="text-sm text-slate-600 transition-colors hover:text-indigo-500"
               >
                 {item.label}
               </a>
@@ -52,7 +48,7 @@ export default function Navigation() {
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="메뉴"
         >
-          <div className={`space-y-1.5 ${scrolled ? 'text-slate-900' : 'text-white'}`}>
+          <div className="space-y-1.5 text-slate-900">
             <span className="block w-6 h-0.5 bg-current" />
             <span className="block w-6 h-0.5 bg-current" />
             <span className="block w-6 h-0.5 bg-current" />
